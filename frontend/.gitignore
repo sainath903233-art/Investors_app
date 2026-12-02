@@ -16,3 +16,8 @@ db.sqlite3
 .vscode/
 .idea/
 .DS_Store
+# Generated Django static files
+staticfiles/
+
+# Temporary settings backup
+investsmart_web/settings_backup.py

@@ -5,12 +5,14 @@ psycopg2-binary==2.9.9
 passlib[bcrypt]==1.7.4
 python-jose[cryptography]==3.3.0
 python-multipart==0.0.9
-yfinance
+#yfinance
 #yfinance==0.2.40
+yfinance==1.7.0
 pandas==2.2.2
 numpy==1.26.4
 ta==0.11.0
 apscheduler==3.10.4
 requests==2.32.3
 python-dotenv==1.0.1
-pydantic[email]==2.7.1
+pydantic[email]==2.12.5
+google-genai==2.25.0

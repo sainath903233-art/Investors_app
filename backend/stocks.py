@@ -383,3 +383,5 @@ def get_cached_indices() -> dict:
         _cache["last_updated"] = datetime.now()
 
     return _cache["indices"]
+
+
